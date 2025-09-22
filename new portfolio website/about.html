@@ -1,0 +1,57 @@
+<section id="about" style="padding: 50px; min-height: 100vh; color: white; font-family: Arial, sans-serif; text-align: center; background: linear-gradient(-45deg, #0f0f0f, #1a1a1a, #00ffcc, #121212); background-size: 400% 400%; animation: gradientShift 12s ease infinite;">
+  <h2 style="font-size: 2.8rem; margin-bottom: 20px; color: #00ffcc;">About Me</h2>
+  
+  <p style="line-height: 1.8; max-width: 800px; margin: auto; font-size: 1.2rem;">
+    Yo, I’m <strong>BenzionX</strong> – a 16-year-old, 6'6" center who loves balling, coding, and building the future.  
+    My mission: play in the NBA, break records, and also create a tech company that impacts society positively.  
+  </p>
+
+  <!-- 🎵 Music Player + Buttons -->
+  <div style="margin-top: 40px;">
+    <!-- 🎵 Music -->
+    <audio id="bg-music" autoplay loop muted>
+      <source src="./14 Wake Up (feat. Rema).m4a" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <!-- Music Button -->
+    <button onclick="toggleMusic()" style="padding: 12px 25px; margin: 8px; background: #00ffcc; color: #000; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.3s;">
+      🔊 Play Music
+    </button>
+
+    <!-- Back to Home -->
+    <a href="./Portfolio page.html" style="padding: 12px 25px; margin: 8px; background: #6a00ff; color: white; border: none; border-radius: 8px; font-weight: bold; text-decoration: none; transition: 0.3s;">
+      ⬅ Home
+    </a>
+  </div>
+</section>
+
+<!-- Background Animation -->
+<style>
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Hover Effects */
+  button:hover {
+    background: #00bfa6;
+  }
+  a:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+  }
+</style>
+
+<script>
+  function toggleMusic() {
+    const music = document.getElementById("bg-music");
+    if (music.muted) {
+      music.muted = false;
+      music.play();
+    } else {
+      music.muted = true;
+    }
+  }
+</script>
